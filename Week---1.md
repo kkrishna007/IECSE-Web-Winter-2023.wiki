@@ -10,7 +10,8 @@ Your Task for this week is creating a website given in the Figma File using Pure
 * [Selectors](https://www.w3schools.com/css/css_selectors.asp)<br/>
 * [Box Model](https://www.w3schools.com/css/css_boxmodel.asp)<br/>
 * [Pseudo Classes](https://www.w3schools.com/css/css_pseudo_classes.asp)<br/>
-* [Introductory Video](https://www.youtube.com/watch?v=yfoY53QXEnI&t=1s)<br/>
+* [Video Tutorial 1](https://www.youtube.com/watch?v=yfoY53QXEnI&t=1s)<br/>
+* [Video Tutorial 2](https://www.youtube.com/watch?v=1Rs2ND1ryYc)<br/>
 ***
 ### Flexbox
 Flexbox is used to layout content with CSS
