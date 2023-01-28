@@ -25,7 +25,7 @@ Set up Live Server by going through this [article](https://www.freecodecamp.org/
 ### Cloning and pull codes:
 
 * Clone the repository using  `https://github.com/kkrishna007/IECSE-Web-Winter-2023.git`
-* Move to this directory using `cd IECSE-Web-winter-2022`
+* Move to this directory using `cd IECSE-Web-winter-2023`
 
 * Create a new branch with your name using the command `git checkout -b <branch-name>`, with branch name in format <first-name>"-"<last-name>. eg.- `git checkout -b <your-name-here>`
 
