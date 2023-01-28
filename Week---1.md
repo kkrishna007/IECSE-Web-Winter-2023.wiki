@@ -43,7 +43,7 @@ https://www.figma.com/file/lFNp7AkCbJynqq1LfWNdmu/IECSE-Web-Spring-Bootcamp?node
 You have to code the design as given in the Figma file above. It doesn't have to be exact and you can take creative liberties as you wish :)
 
 
-#### Note: All the necessary [images](https://github.com/Prajnaprabhu3/IECSE-Web-Spring-2022) are provided in the main branch.
+#### Note: All the necessary [images](https://github.com/kkrishna007/IECSE-Web-Winter-2023) are provided in the main branch.
 ### Documenting Your Work
 To submit your work for this task, follow these steps :
 * Create a folder named `Task 1`
