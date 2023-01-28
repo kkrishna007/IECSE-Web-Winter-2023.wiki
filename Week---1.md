@@ -37,7 +37,6 @@ Responsive websites look good on every screen, from a mobile phone to a televisi
 
 For this task, you'll have to create the website given below using pure HTML and CSS
 
-Task present here
 https://www.figma.com/file/lFNp7AkCbJynqq1LfWNdmu/IECSE-Web-Spring-Bootcamp?node-id=0%3A1
 
 You have to code the design as given in the Figma file above. It doesn't have to be exact and you can take creative liberties as you wish :)
@@ -59,3 +58,5 @@ You can also document your progress in a Markdown file in the following format:
 ## Fonts Used:
 // mention all the fonts used 
 ```
+
+### Note: You will not be allowed to use any framework for styling (No Bootstrap)
